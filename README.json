@@ -42,7 +42,7 @@
                 "open_issues": 13,
                 "owner": "wiedehopf",
                 "repo": "readsb",
-                "stars": 713,
+                "stars": 714,
                 "topics": [
                   "1090",
                   "1090mhz",
@@ -74,7 +74,7 @@
                 "open_issues": 10,
                 "owner": "junzis",
                 "repo": "pyModeS",
-                "stars": 674,
+                "stars": 675,
                 "topics": [
                   "ads-b",
                   "adsb",
@@ -172,7 +172,7 @@
                 "id": 616883526,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T14:48:04Z",
+                "last_commit": "2026-12-01T17:52:33Z",
                 "open_issues": 5,
                 "owner": "sdr-enthusiasts",
                 "repo": "docker-adsb-ultrafeeder",
@@ -197,7 +197,7 @@
                 "open_issues": 0,
                 "owner": "adsbfi",
                 "repo": "adsb-fi-scripts",
-                "stars": 199,
+                "stars": 201,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:20:32.292Z"
@@ -263,10 +263,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-21T15:12:11Z",
-                "open_issues": 50,
+                "open_issues": 51,
                 "owner": "wiedehopf",
                 "repo": "tar1090",
-                "stars": 1988,
+                "stars": 1990,
                 "topics": [
                   "1090",
                   "1090mhz",
@@ -336,8 +336,8 @@
                 "id": 1221157235,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T13:35:19Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T21:24:54Z",
+                "open_issues": 0,
                 "owner": "blindp3w",
                 "repo": "readsbstats",
                 "stars": 2,
@@ -458,7 +458,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T18:42:32.439Z",
+    "last_updated": "2026-12-02T01:37:36.797Z",
     "original_repository_info": {
       "archived": false,
       "description": "📡 A curated list of awesome ADS-B tools, projects, images, resources and other shiny things.",
@@ -470,7 +470,7 @@
       "open_issues": 13,
       "owner": "rickstaa",
       "repo": "awesome-adsb",
-      "stars": 404,
+      "stars": 405,
       "topics": [
         "adsb",
         "awesome",

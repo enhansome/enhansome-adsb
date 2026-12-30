@@ -21,7 +21,7 @@
                 "open_issues": 39,
                 "owner": "MalcolmRobb",
                 "repo": "dump1090",
-                "stars": 1116,
+                "stars": 1117,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:20:32.292Z"
@@ -38,11 +38,11 @@
                 "id": 326161007,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T17:45:59Z",
-                "open_issues": 13,
+                "last_commit": "2026-12-28T01:10:23Z",
+                "open_issues": 12,
                 "owner": "wiedehopf",
                 "repo": "readsb",
-                "stars": 714,
+                "stars": 730,
                 "topics": [
                   "1090",
                   "1090mhz",
@@ -70,11 +70,11 @@
                 "id": 32406884,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-11T17:16:58Z",
+                "last_commit": "2026-12-07T12:00:55Z",
                 "open_issues": 10,
                 "owner": "junzis",
                 "repo": "pyModeS",
-                "stars": 675,
+                "stars": 677,
                 "topics": [
                   "ads-b",
                   "adsb",
@@ -99,11 +99,11 @@
                 "id": 347022933,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T11:51:15Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-28T15:34:53Z",
+                "open_issues": 9,
                 "owner": "sdr-enthusiasts",
                 "repo": "plane-alert-db",
-                "stars": 148,
+                "stars": 150,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:20:32.292Z"
@@ -145,7 +145,7 @@
                 "open_issues": 8,
                 "owner": "eastham",
                 "repo": "adsb_actions",
-                "stars": 4,
+                "stars": 5,
                 "topics": [
                   "ads-b",
                   "aviation"
@@ -172,11 +172,11 @@
                 "id": 616883526,
                 "language": "Shell",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T15:29:13Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-27T05:15:55Z",
+                "open_issues": 9,
                 "owner": "sdr-enthusiasts",
                 "repo": "docker-adsb-ultrafeeder",
-                "stars": 610,
+                "stars": 620,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:20:32.292Z"
@@ -197,7 +197,7 @@
                 "open_issues": 0,
                 "owner": "adsbfi",
                 "repo": "adsb-fi-scripts",
-                "stars": 202,
+                "stars": 208,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:20:32.292Z"
@@ -214,11 +214,11 @@
                 "id": 596639326,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2024-10-18T18:15:11Z",
+                "last_commit": "2026-12-15T02:24:50Z",
                 "open_issues": 3,
                 "owner": "adsblol",
                 "repo": "feed",
-                "stars": 79,
+                "stars": 82,
                 "topics": [
                   "1090",
                   "1090mhz",
@@ -262,11 +262,11 @@
                 "id": 182764313,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-21T15:12:11Z",
+                "last_commit": "2026-12-29T00:50:42Z",
                 "open_issues": 51,
                 "owner": "wiedehopf",
                 "repo": "tar1090",
-                "stars": 1991,
+                "stars": 2009,
                 "topics": [
                   "1090",
                   "1090mhz",
@@ -298,7 +298,7 @@
                 "open_issues": 0,
                 "owner": "amnesica",
                 "repo": "BelugaProject",
-                "stars": 93,
+                "stars": 94,
                 "topics": [
                   "ads-b",
                   "adsb",
@@ -336,11 +336,11 @@
                 "id": 1221157235,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-02T17:01:17Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-28T01:06:49Z",
+                "open_issues": 1,
                 "owner": "blindp3w",
                 "repo": "readsbstats",
-                "stars": 2,
+                "stars": 3,
                 "topics": [
                   "acars",
                   "ads-b",
@@ -381,7 +381,7 @@
                 "open_issues": 0,
                 "owner": "d4rken",
                 "repo": "adsb-meta-tracker",
-                "stars": 13,
+                "stars": 14,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:20:32.292Z"
@@ -405,11 +405,11 @@
                 "id": 270504039,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-13T15:56:44Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-30T03:52:08Z",
+                "open_issues": 11,
                 "owner": "Jxck-S",
                 "repo": "plane-notify",
-                "stars": 2555,
+                "stars": 2556,
                 "topics": [
                   "acas",
                   "ads-b",
@@ -458,7 +458,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T06:35:17.016Z",
+    "last_updated": "2026-12-30T04:02:47.691Z",
     "original_repository_info": {
       "archived": false,
       "description": "📡 A curated list of awesome ADS-B tools, projects, images, resources and other shiny things.",
@@ -467,10 +467,10 @@
       "language": "HTML",
       "license": "CC0-1.0",
       "last_commit": "2026-11-01T09:01:03Z",
-      "open_issues": 13,
+      "open_issues": 26,
       "owner": "rickstaa",
       "repo": "awesome-adsb",
-      "stars": 405,
+      "stars": 408,
       "topics": [
         "adsb",
         "awesome",
